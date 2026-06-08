@@ -1,0 +1,12 @@
+{
+  "_comment": "High-level input for scripts/generate-proof.js. The script derives the identity commitment with Poseidon, builds the Merkle tree from registeredCommitments (inserting ours at leafIndex), and computes the membership path + nullifier hash. For a fully-specified witness, instead provide root/pathElements/pathIndices/nullifierHash directly.",
+
+  "identityNullifier": "11872877026223880716919712985895787069249276047109604976306640050130212183267",
+  "identityTrapdoor": "75696368098230557559726840903556068967467711790350444092492048048335851259420",
+
+  "externalNullifier": "0",
+  "vote": "1",
+
+  "leafIndex": 0,
+  "registeredCommitments": []
+}
